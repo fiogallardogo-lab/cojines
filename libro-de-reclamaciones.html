@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro de Reclamaciones Virtual | BeConfort</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .form-reclamacion { max-width: 600px; margin: 40px auto; padding: 20px; border: 1px solid #ddd; border-radius: 10px; }
+        .form-group { margin-bottom: 15px; display: flex; flex-direction: column; }
+        label { font-weight: bold; margin-bottom: 5px; font-size: 0.9rem; }
+        input, select, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        .btn-enviar { background: #0056b3; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Libro de Reclamaciones Virtual</h1>
+        <p>Conforme a lo establecido en el Código de Protección y Defensa del Consumidor.</p>
+
+        <form action="https://formspree.io/f/tu-id-aqui" method="POST" class="form-reclamacion">
+            
+            <h3>1. Identificación del Consumidor</h3>
+            <div class="form-group">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label>DNI / CE</label>
+                <input type="text" name="documento" required>
+            </div>
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <h3>2. Detalle de la Reclamación</h3>
+            <div class="form-group">
+                <label>Tipo</label>
+                <select name="tipo">
+                    <option value="Reclamo">Reclamo (Disconformidad con el producto)</option>
+                    <option value="Queja">Queja (Malestar por la atención)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Descripción del incidente</label>
+                <textarea name="detalle" rows="5" required></textarea>
+            </div>
+            <div class="form-group">
+                <label>Pedido del consumidor (¿Qué solicita?)</label>
+                <textarea name="pedido" rows="3" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Reclamación</button>
+        </form>
+        
+        <a href="index.html">Volver al inicio</a>
+    </div>
+
+</body>
+</html>
